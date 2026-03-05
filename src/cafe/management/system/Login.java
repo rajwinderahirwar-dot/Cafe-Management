@@ -184,7 +184,7 @@ public class Login extends javax.swing.JFrame {
                 eyebtnActionPerformed(evt);
             }
         });
-        getContentPane().add(eyebtn, new org.netbeans.lib.awtextra.AbsoluteConstraints(790, 350, 20, 20));
+        getContentPane().add(eyebtn, new org.netbeans.lib.awtextra.AbsoluteConstraints(790, 340, 30, 40));
 
         jLabel5.setIcon(new javax.swing.ImageIcon(getClass().getResource("/images/first page background.PNG"))); // NOI18N
         getContentPane().add(jLabel5, new org.netbeans.lib.awtextra.AbsoluteConstraints(0, 0, -1, -1));
