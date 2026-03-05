@@ -26,6 +26,7 @@ public class Login extends javax.swing.JFrame {
      */
     public Login() {
         initComponents();
+        eyebtn.setVisible(false);
         boolean remembered = prefs.getBoolean("rememberMe",false);
         if(remembered)
         {
@@ -78,7 +79,7 @@ public class Login extends javax.swing.JFrame {
         txtpassword = new javax.swing.JPasswordField();
         jButton1 = new javax.swing.JButton();
         jButton2 = new javax.swing.JButton();
-        jButton3 = new javax.swing.JButton();
+        eyebtn = new javax.swing.JButton();
         jLabel5 = new javax.swing.JLabel();
 
         setDefaultCloseOperation(javax.swing.WindowConstants.EXIT_ON_CLOSE);
@@ -174,13 +175,16 @@ public class Login extends javax.swing.JFrame {
         jButton2.setText("jButton2");
         getContentPane().add(jButton2, new org.netbeans.lib.awtextra.AbsoluteConstraints(710, 350, -1, -1));
 
-        jButton3.setText("👁️");
-        jButton3.addActionListener(new java.awt.event.ActionListener() {
+        eyebtn.setBackground(new java.awt.Color(236, 235, 189));
+        eyebtn.setText("👁️");
+        eyebtn.setToolTipText("");
+        eyebtn.setBorder(null);
+        eyebtn.addActionListener(new java.awt.event.ActionListener() {
             public void actionPerformed(java.awt.event.ActionEvent evt) {
-                jButton3ActionPerformed(evt);
+                eyebtnActionPerformed(evt);
             }
         });
-        getContentPane().add(jButton3, new org.netbeans.lib.awtextra.AbsoluteConstraints(790, 350, 50, 20));
+        getContentPane().add(eyebtn, new org.netbeans.lib.awtextra.AbsoluteConstraints(790, 350, 20, 20));
 
         jLabel5.setIcon(new javax.swing.ImageIcon(getClass().getResource("/images/first page background.PNG"))); // NOI18N
         getContentPane().add(jLabel5, new org.netbeans.lib.awtextra.AbsoluteConstraints(0, 0, -1, -1));
@@ -256,6 +260,8 @@ public class Login extends javax.swing.JFrame {
     private void txtpasswordKeyReleased(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_txtpasswordKeyReleased
         // TODO add your handling code here:
         validateFields();
+        eyebtn.setVisible(true);
+        
     }//GEN-LAST:event_txtpasswordKeyReleased
 
     private void jButton1ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jButton1ActionPerformed
@@ -273,7 +279,7 @@ public class Login extends javax.swing.JFrame {
         new ForgotPassword().setVisible(true);
     }//GEN-LAST:event_forgotPasswordbtnActionPerformed
 
-    private void jButton3ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jButton3ActionPerformed
+    private void eyebtnActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_eyebtnActionPerformed
         // TODO add your handling code here:
          if (show == false) {
             txtpassword.setEchoChar((char) 0);
@@ -282,7 +288,7 @@ public class Login extends javax.swing.JFrame {
             txtpassword.setEchoChar('*');
             show = false;
         }
-    }//GEN-LAST:event_jButton3ActionPerformed
+    }//GEN-LAST:event_eyebtnActionPerformed
 
     /**
      * @param args the command line arguments
@@ -313,10 +319,10 @@ public class Login extends javax.swing.JFrame {
     private javax.swing.JButton btnLogin;
     private javax.swing.JButton btnSignUp;
     private javax.swing.JTextField emailtxt;
+    private javax.swing.JButton eyebtn;
     private javax.swing.JButton forgotPasswordbtn;
     private javax.swing.JButton jButton1;
     private javax.swing.JButton jButton2;
-    private javax.swing.JButton jButton3;
     private javax.swing.JLabel jLabel1;
     private javax.swing.JLabel jLabel2;
     private javax.swing.JLabel jLabel3;
