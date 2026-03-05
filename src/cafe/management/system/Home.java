@@ -96,11 +96,16 @@ public class Home extends javax.swing.JFrame {
         btnChangePassword.setIcon(new javax.swing.ImageIcon(getClass().getResource("/images/change Password.png"))); // NOI18N
         btnChangePassword.setText("Change Password");
         btnChangePassword.setCursor(new java.awt.Cursor(java.awt.Cursor.HAND_CURSOR));
+        btnChangePassword.addActionListener(new java.awt.event.ActionListener() {
+            public void actionPerformed(java.awt.event.ActionEvent evt) {
+                btnChangePasswordActionPerformed(evt);
+            }
+        });
         getContentPane().add(btnChangePassword, new org.netbeans.lib.awtextra.AbsoluteConstraints(696, 6, -1, -1));
 
         btnChangeSecurity.setFont(new java.awt.Font("Segoe UI", 1, 14)); // NOI18N
         btnChangeSecurity.setIcon(new javax.swing.ImageIcon(getClass().getResource("/images/change Security Question.png"))); // NOI18N
-        btnChangeSecurity.setText("Change Sequrity Question");
+        btnChangeSecurity.setText("Change Security Question");
         btnChangeSecurity.setCursor(new java.awt.Cursor(java.awt.Cursor.HAND_CURSOR));
         getContentPane().add(btnChangeSecurity, new org.netbeans.lib.awtextra.AbsoluteConstraints(893, 6, -1, -1));
 
@@ -212,6 +217,11 @@ public class Home extends javax.swing.JFrame {
         // TODO add your handling code here:
         new ViewBillsOrderedPlacedDetails().setVisible(true);
     }//GEN-LAST:event_btnViewBillsPlacedOderedDetailsActionPerformed
+
+    private void btnChangePasswordActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnChangePasswordActionPerformed
+        // TODO add your handling code here:
+        new ChangePassword(email).setVisible(true);
+    }//GEN-LAST:event_btnChangePasswordActionPerformed
 
     /**
      * @param args the command line arguments

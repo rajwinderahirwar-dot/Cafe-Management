@@ -176,15 +176,16 @@ public class Login extends javax.swing.JFrame {
         getContentPane().add(jButton2, new org.netbeans.lib.awtextra.AbsoluteConstraints(710, 350, -1, -1));
 
         eyebtn.setBackground(new java.awt.Color(236, 235, 189));
-        eyebtn.setIcon(new javax.swing.ImageIcon(getClass().getResource("/images/eye-removebg-preview.jpeg"))); // NOI18N
+        eyebtn.setText("👁️");
         eyebtn.setToolTipText("");
         eyebtn.setBorder(null);
+        eyebtn.setBorderPainted(false);
         eyebtn.addActionListener(new java.awt.event.ActionListener() {
             public void actionPerformed(java.awt.event.ActionEvent evt) {
                 eyebtnActionPerformed(evt);
             }
         });
-        getContentPane().add(eyebtn, new org.netbeans.lib.awtextra.AbsoluteConstraints(790, 340, 30, 40));
+        getContentPane().add(eyebtn, new org.netbeans.lib.awtextra.AbsoluteConstraints(800, 350, 20, 20));
 
         jLabel5.setIcon(new javax.swing.ImageIcon(getClass().getResource("/images/first page background.PNG"))); // NOI18N
         getContentPane().add(jLabel5, new org.netbeans.lib.awtextra.AbsoluteConstraints(0, 0, -1, -1));
