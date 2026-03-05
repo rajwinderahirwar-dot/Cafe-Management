@@ -176,7 +176,7 @@ public class Login extends javax.swing.JFrame {
         getContentPane().add(jButton2, new org.netbeans.lib.awtextra.AbsoluteConstraints(710, 350, -1, -1));
 
         eyebtn.setBackground(new java.awt.Color(236, 235, 189));
-        eyebtn.setText("👁️");
+        eyebtn.setIcon(new javax.swing.ImageIcon(getClass().getResource("/images/eye-removebg-preview.jpeg"))); // NOI18N
         eyebtn.setToolTipText("");
         eyebtn.setBorder(null);
         eyebtn.addActionListener(new java.awt.event.ActionListener() {

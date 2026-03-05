@@ -242,7 +242,9 @@
         <Property name="background" type="java.awt.Color" editor="org.netbeans.beaninfo.editors.ColorEditor">
           <Color blue="bd" green="eb" red="ec" type="rgb"/>
         </Property>
-        <Property name="text" type="java.lang.String" value="\ud83d\udc41&#xfe0f;" containsInvalidXMLChars="true"/>
+        <Property name="icon" type="javax.swing.Icon" editor="org.netbeans.modules.form.editors2.IconEditor">
+          <Image iconType="3" name="/images/eye-removebg-preview.jpeg"/>
+        </Property>
         <Property name="toolTipText" type="java.lang.String" value=""/>
         <Property name="border" type="javax.swing.border.Border" editor="org.netbeans.modules.form.editors2.BorderEditor">
           <Border info="null"/>
