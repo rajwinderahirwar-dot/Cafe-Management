@@ -101,4 +101,29 @@ public class UserDao {
             JOptionPane.showMessageDialog(null, e);
         }
     }
+    
+    public static void changeSecurityQuestion(String email,String password,String SecurityQuestion,String answer)
+    {
+        try
+        {
+            ResultSet rs = Dboperations.getData("select * from users where email = '"+email+"' and password='"+password+"'");
+            if(rs.next())
+            {
+                update(email, SecurityQuestion, answer);
+            }
+            else
+            {
+                JOptionPane.showMessageDialog(null, "Password is wrong!");
+            }
+        }
+        catch(Exception e)
+        {
+            JOptionPane.showMessageDialog(null, e);
+        }
+    }
+    public static void update(String email,String SecurityQuestion , String answer)
+    {
+        String query = "update users set SecurityQuestion='"+SecurityQuestion+"',answer='"+answer+"',where email='"+email+"'";
+        Dboperations.setDataorDelete(query, "Security Question changed Successfully");
+    }
 }

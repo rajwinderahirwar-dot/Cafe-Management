@@ -107,6 +107,11 @@ public class Home extends javax.swing.JFrame {
         btnChangeSecurity.setIcon(new javax.swing.ImageIcon(getClass().getResource("/images/change Security Question.png"))); // NOI18N
         btnChangeSecurity.setText("Change Security Question");
         btnChangeSecurity.setCursor(new java.awt.Cursor(java.awt.Cursor.HAND_CURSOR));
+        btnChangeSecurity.addActionListener(new java.awt.event.ActionListener() {
+            public void actionPerformed(java.awt.event.ActionEvent evt) {
+                btnChangeSecurityActionPerformed(evt);
+            }
+        });
         getContentPane().add(btnChangeSecurity, new org.netbeans.lib.awtextra.AbsoluteConstraints(893, 6, -1, -1));
 
         btnExit.setFont(new java.awt.Font("Segoe UI", 1, 14)); // NOI18N
@@ -222,6 +227,11 @@ public class Home extends javax.swing.JFrame {
         // TODO add your handling code here:
         new ChangePassword(email).setVisible(true);
     }//GEN-LAST:event_btnChangePasswordActionPerformed
+
+    private void btnChangeSecurityActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnChangeSecurityActionPerformed
+        // TODO add your handling code here:
+        new ChangeSecurityQuestion(email).setVisible(true);
+    }//GEN-LAST:event_btnChangeSecurityActionPerformed
 
     /**
      * @param args the command line arguments
