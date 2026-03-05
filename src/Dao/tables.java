@@ -14,7 +14,7 @@ public class tables {
     public static void main(String[] args){
         try{
             String userTable = "create table users(Id int primary key AUTO_INCREMENT,name varchar(300),email varchar(200),password varchar(200),address varchar(300),securityQuestion varchar(200),answer varchar(300),mobileNumber varchar(10), status varchar(20), UNIQUE(email))";
-            String adminDetails = "insert into users(name,email,password,address,securityQuestion,answer,mobileNumber,status) values('Admin','admin@gmail.com','admin','India','2.What is your favourite color?','red',1223344556,'true')";
+            String adminDetails = "insert into users(name,email,password,address,securityQuestion,answer,mobileNumber,status) values('Admin','admin@gmail.com','admin','India','What is your favourite color?','red',1223344556,'true')";
             String Catergory = "create table category(id int primary key AUTO_INCREMENT, categoryname varchar(200))";
             String Product = "create table product(id int primary key AUTO_INCREMENT, name varchar(300), category varchar(300), price varchar(100))";
             String BillTable = "create table bill(id int primary key,name varchar(200),mobileNumber varchar(200),email varchar(200),date varchar(50),total varchar(200),createdBy varchar(200))";
